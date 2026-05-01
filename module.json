@@ -1,7 +1,7 @@
 {
   "id": "expenses",
   "name": "Finanzas",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "convive": ">=0.2.0",
   "description": "Gastos compartidos con splits, recibos y ciclo de pago.",
   "icon": "wallet",
